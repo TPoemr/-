@@ -1,0 +1,9 @@
+[package]
+name = "gomoku"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+eframe = "0.29"
+rodio = { version = "0.19", default-features = false }
+ab_glyph = "0.2"
